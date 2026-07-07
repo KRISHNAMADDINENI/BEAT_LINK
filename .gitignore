@@ -1,0 +1,7 @@
+frontend/node_modules/
+backend/build_new*/
+backend/build_new/
+backend/build_new2/
+backend/build_new3/
+backend/.gradle/
+*.zip
